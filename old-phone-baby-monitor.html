@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#4A90E2" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
+
+    <title>Turn an Old Android Phone into a Free Wi-Fi Baby Cam &amp; Monitor</title>
+    <meta name="description" content="Repurpose any spare or old Android phone (Android 7.0+) into a private HD Wi-Fi baby cam and monitor with cry alerts, crib motion zones, night vision, and browser viewing — free with no cloud or account.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://apadev232228-commits.github.io/BabyMonitor/old-phone-baby-monitor.html">
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Baby Monitor for Parents">
+    <meta property="og:title" content="Turn an Old Android Phone into a Free Wi-Fi Baby Cam &amp; Monitor">
+    <meta property="og:description" content="Give a spare Android phone a second life as a secure local Wi-Fi nursery camera. No cloud servers, no login, no monthly fees.">
+    <meta property="og:url" content="https://apadev232228-commits.github.io/BabyMonitor/old-phone-baby-monitor.html">
+    <meta property="og:image" content="https://apadev232228-commits.github.io/BabyMonitor/store_banner_full.jpg">
+
+    <link rel="icon" type="image/png" sizes="192x192" href="./app-icon.png">
+    <link rel="apple-touch-icon" href="./app-icon.png">
+    <link rel="manifest" href="./site.webmanifest">
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1LGHE8L8XV"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-1LGHE8L8XV');
+    </script>
+
+    <style>
+        :root {
+            --bg-page: #F8F9FA; --bg-surface: #FFFFFF; --bg-card: #FAFBFC; --bg-pill: #EAF3FD;
+            --border-subtle: #E2E8F0; --text-primary: #1A1D29; --text-secondary: #475569; --text-muted: #64748B;
+            --blue: #4A90E2; --blue-text: #1D5FA7; --shadow-sm: 0 2px 10px rgba(26,29,41,0.06);
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg-page: #121212; --bg-surface: #1E1E1E; --bg-card: #252525; --bg-pill: rgba(107,163,232,0.16);
+                --border-subtle: #333742; --text-primary: #F1F5F9; --text-secondary: #CBD5E1; --text-muted: #94A3B8;
+                --blue: #6BA3E8; --blue-text: #8EC0F8; --shadow-sm: 0 2px 12px rgba(0,0,0,0.35);
+            }
+        }
+        *, *::before, *::after { box-sizing: border-box; }
+        body { margin: 0; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg-page); color: var(--text-primary); line-height: 1.65; }
+        a { color: var(--blue-text); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .container { max-width: 960px; margin: 0 auto; padding-inline: 20px; }
+        .site-header { position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--bg-page) 88%, transparent); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border-subtle); }
+        .nav-row { display: flex; align-items: center; justify-content: space-between; min-height: 68px; gap: 12px; }
+        .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; color: var(--text-primary); }
+        .brand img { width: 36px; height: 36px; border-radius: 10px; }
+        .btn-play { display: inline-flex; align-items: center; gap: 8px; background: linear-gradient(135deg, #2E5C8A, #4A90E2); color: #fff !important; font-weight: 600; font-size: 0.92rem; padding: 10px 18px; border-radius: 999px; text-decoration: none !important; }
+        .card { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: 18px; padding: clamp(22px, 4vw, 40px); box-shadow: var(--shadow-sm); margin: 32px auto; }
+        .pill { display: inline-block; background: var(--bg-pill); color: var(--blue-text); font-weight: 600; font-size: 0.82rem; padding: 4px 12px; border-radius: 999px; margin-bottom: 12px; }
+        h1 { font-size: clamp(1.6rem, 3.5vw, 2.2rem); line-height: 1.22; margin: 0 0 12px; }
+        h2 { font-size: 1.25rem; margin: 28px 0 10px; }
+        p, li { color: var(--text-secondary); }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 20px 0; }
+        .mini-card { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 14px; padding: 16px; }
+        .mini-card strong { display: block; color: var(--text-primary); margin-bottom: 4px; }
+        footer { text-align: center; padding: 28px 20px 44px; color: var(--text-muted); font-size: 0.88rem; }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-row">
+            <a class="brand" href="./"><img src="./app-icon.png" alt="Baby Monitor icon"><span>Baby Monitor for Parents</span></a>
+            <a class="btn-play" href="https://play.google.com/store/apps/details?id=apadev232228.babymonitor&referrer=utm_source%3Dseo_old_phone%26utm_medium%3Dorganic_web">Get it on Google Play</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="card">
+            <span class="pill">♻️ Repurpose a Spare Phone</span>
+            <h1>Turn Any Old Android Phone into a Private Wi-Fi Baby Cam</h1>
+            <p>You don't need a $200 nursery camera or a $10/month cloud subscription. If you have an old Android phone (Android 7.0+) sitting in a drawer—like a Pixel 3, Galaxy, or Motorola—you can turn it into a dedicated <strong>Baby Station</strong> in under 60 seconds.</p>
+
+            <div class="grid">
+                <div class="mini-card"><strong>🔋 Eco Battery Saver Mode</strong><span>Dims the spare phone's screen while keeping video, audio, and alerts running overnight.</span></div>
+                <div class="mini-card"><strong>🌙 Low-Light Night Vision</strong><span>Software exposure boost plus soft screen nightlight or torch control for dark rooms.</span></div>
+                <div class="mini-card"><strong>💻 Watch on Any Browser</strong><span>Only have one spare phone? Monitor from your laptop, iPad, or Mac on the same Wi-Fi.</span></div>
+            </div>
+
+            <h2>3-Step Setup on Your Spare Phone</h2>
+            <ol>
+                <li><strong>Install on the spare phone</strong> and tap <strong>Baby Station</strong>. Plug it into a charger aimed at the crib.</li>
+                <li><strong>Open on your main phone</strong> (Parent Station) on the same Wi-Fi — it discovers the Baby Station automatically, or pair via QR code.</li>
+                <li><strong>Optional:</strong> Enable <strong>Custom Crib Motion Zones</strong> and <strong>Baby Cry Alerts</strong> (free 12-hour Pro pass or one-time Lifetime unlock).</li>
+            </ol>
+
+            <h2>Why Older Phones Work Great</h2>
+            <p>Baby Monitor for Parents streams lightweight MJPEG video + PCM audio directly over your home Wi-Fi with zero heavy cloud encoding or background account services, so even older Android phones stay cool and responsive.</p>
+
+            <p style="margin-top: 28px;">
+                <a class="btn-play" href="https://play.google.com/store/apps/details?id=apadev232228.babymonitor&referrer=utm_source%3Dseo_old_phone%26utm_medium%3Dorganic_web">Download Free on Google Play</a>
+            </p>
+        </article>
+    </main>
+
+    <footer>
+        <a href="./">Home</a> · <a href="./offline-wifi-baby-monitor.html">Offline Wi-Fi Monitor</a> · <a href="./travel-baby-monitor.html">Travel Baby Monitor</a> · <a href="./privacy.html">Privacy Policy</a>
+    </footer>
+</body>
+</html>
