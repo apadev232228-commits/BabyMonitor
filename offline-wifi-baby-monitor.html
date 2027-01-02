@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#4A90E2" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
+
+    <title>Private Offline Wi-Fi Baby Cam &amp; Monitor — No Cloud, No Account</title>
+    <meta name="description" content="A 100% private local Wi-Fi baby cam and monitor app for Android. Video and audio stay strictly inside your home network — no cloud servers, no login, and works even when internet is down.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://apadev232228-commits.github.io/BabyMonitor/offline-wifi-baby-monitor.html">
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Baby Monitor for Parents">
+    <meta property="og:title" content="Private Offline Wi-Fi Baby Cam &amp; Monitor — No Cloud, No Account">
+    <meta property="og:description" content="Keep nursery video strictly inside your home Wi-Fi. Zero cloud uploads, optional 4-digit pairing PIN, and full offline reliability.">
+    <meta property="og:url" content="https://apadev232228-commits.github.io/BabyMonitor/offline-wifi-baby-monitor.html">
+    <meta property="og:image" content="https://apadev232228-commits.github.io/BabyMonitor/store_banner_full.jpg">
+
+    <link rel="icon" type="image/png" sizes="192x192" href="./app-icon.png">
+    <link rel="apple-touch-icon" href="./app-icon.png">
+    <link rel="manifest" href="./site.webmanifest">
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1LGHE8L8XV"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-1LGHE8L8XV');
+    </script>
+
+    <style>
+        :root {
+            --bg-page: #F8F9FA; --bg-surface: #FFFFFF; --bg-card: #FAFBFC; --bg-pill: #EAF3FD;
+            --border-subtle: #E2E8F0; --text-primary: #1A1D29; --text-secondary: #475569; --text-muted: #64748B;
+            --blue: #4A90E2; --blue-text: #1D5FA7; --shadow-sm: 0 2px 10px rgba(26,29,41,0.06);
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg-page: #121212; --bg-surface: #1E1E1E; --bg-card: #252525; --bg-pill: rgba(107,163,232,0.16);
+                --border-subtle: #333742; --text-primary: #F1F5F9; --text-secondary: #CBD5E1; --text-muted: #94A3B8;
+                --blue: #6BA3E8; --blue-text: #8EC0F8; --shadow-sm: 0 2px 12px rgba(0,0,0,0.35);
+            }
+        }
+        *, *::before, *::after { box-sizing: border-box; }
+        body { margin: 0; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg-page); color: var(--text-primary); line-height: 1.65; }
+        a { color: var(--blue-text); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .container { max-width: 960px; margin: 0 auto; padding-inline: 20px; }
+        .site-header { position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--bg-page) 88%, transparent); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border-subtle); }
+        .nav-row { display: flex; align-items: center; justify-content: space-between; min-height: 68px; gap: 12px; }
+        .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; color: var(--text-primary); }
+        .brand img { width: 36px; height: 36px; border-radius: 10px; }
+        .btn-play { display: inline-flex; align-items: center; gap: 8px; background: linear-gradient(135deg, #2E5C8A, #4A90E2); color: #fff !important; font-weight: 600; font-size: 0.92rem; padding: 10px 18px; border-radius: 999px; text-decoration: none !important; }
+        .card { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: 18px; padding: clamp(22px, 4vw, 40px); box-shadow: var(--shadow-sm); margin: 32px auto; }
+        .pill { display: inline-block; background: var(--bg-pill); color: var(--blue-text); font-weight: 600; font-size: 0.82rem; padding: 4px 12px; border-radius: 999px; margin-bottom: 12px; }
+        h1 { font-size: clamp(1.6rem, 3.5vw, 2.2rem); line-height: 1.22; margin: 0 0 12px; }
+        h2 { font-size: 1.25rem; margin: 28px 0 10px; }
+        p, li { color: var(--text-secondary); }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 20px 0; }
+        .mini-card { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 14px; padding: 16px; }
+        .mini-card strong { display: block; color: var(--text-primary); margin-bottom: 4px; }
+        footer { text-align: center; padding: 28px 20px 44px; color: var(--text-muted); font-size: 0.88rem; }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-row">
+            <a class="brand" href="./"><img src="./app-icon.png" alt="Baby Monitor icon"><span>Baby Monitor for Parents</span></a>
+            <a class="btn-play" href="https://play.google.com/store/apps/details?id=apadev232228.babymonitor&referrer=utm_source%3Dseo_offline_wifi%26utm_medium%3Dorganic_web">Get it on Google Play</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="card">
+            <span class="pill">🔒 Zero Cloud • Local Wi-Fi Only</span>
+            <h1>Private Offline Wi-Fi Baby Cam &amp; Monitor (No Cloud, No Account)</h1>
+            <p>Most baby monitor apps upload your nursery video to third-party cloud servers, require email logins, and stop working if your internet drops. <strong>Baby Monitor for Parents</strong> streams directly from Baby Station to Parent Station over your local Wi-Fi — nothing ever leaves your home.</p>
+
+            <div class="grid">
+                <div class="mini-card"><strong>🛡️ Zero Cloud Uploads</strong><span>Video &amp; audio travel peer-to-peer on your LAN. Read our <a href="./privacy.html">Privacy Policy</a>.</span></div>
+                <div class="mini-card"><strong>🔐 4-Digit Pairing PIN</strong><span>Lock your Baby Station stream with an optional PIN so only authorized devices can view.</span></div>
+                <div class="mini-card"><strong>📡 Works Without Internet</strong><span>Even if your ISP goes down, local Wi-Fi or a phone hotspot keeps monitoring alive.</span></div>
+            </div>
+
+            <h2>Local Wi-Fi vs. Cloud Baby Monitors</h2>
+            <ul>
+                <li><strong>Privacy:</strong> No cloud video storage, no account sign-up, and no remote server access.</li>
+                <li><strong>Latency:</strong> Direct LAN streaming means instant live video and audio without cloud buffering.</li>
+                <li><strong>Cost:</strong> Core local monitoring is completely free with no monthly subscription.</li>
+            </ul>
+
+            <p style="margin-top: 28px;">
+                <a class="btn-play" href="https://play.google.com/store/apps/details?id=apadev232228.babymonitor&referrer=utm_source%3Dseo_offline_wifi%26utm_medium%3Dorganic_web">Download Free on Google Play</a>
+            </p>
+        </article>
+    </main>
+
+    <footer>
+        <a href="./">Home</a> · <a href="./old-phone-baby-monitor.html">Old Phone Baby Monitor</a> · <a href="./travel-baby-monitor.html">Travel Baby Monitor</a> · <a href="./privacy.html">Privacy Policy</a>
+    </footer>
+</body>
+</html>
